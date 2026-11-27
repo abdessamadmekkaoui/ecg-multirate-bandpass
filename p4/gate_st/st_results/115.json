@@ -1,0 +1,30 @@
+{
+ "record": "115",
+ "case": "115_bw-6",
+ "beats": 1619,
+ "st_clean_uv_median": 50.68695136354105,
+ "Kaiser 1057-tap FIR": {
+  "abs_median_uv": 1.1973295597687041,
+  "abs_p95_uv": 3.9910985325623187,
+  "mean_uv": -0.16368680825332643,
+  "pct_over_50uv": 0.0,
+  "pct_over_100uv": 0.0,
+  "n": 1619
+ },
+ "multirate (proposed)": {
+  "abs_median_uv": 1.1973295597687112,
+  "abs_p95_uv": 5.18842809233098,
+  "mean_uv": -0.1617146780333998,
+  "pct_over_50uv": 0.0,
+  "pct_over_100uv": 0.0,
+  "n": 1619
+ },
+ "IIR Butterworth": {
+  "abs_median_uv": 97.38280419451985,
+  "abs_p95_uv": 116.54007715081882,
+  "mean_uv": -96.630683031898,
+  "pct_over_50uv": 99.50586781964176,
+  "pct_over_100uv": 40.64237183446572,
+  "n": 1619
+ }
+}

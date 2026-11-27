@@ -1,0 +1,197 @@
+{
+ "kaiser": {
+  "synthesis": {
+   "lut": 155,
+   "ff": 104,
+   "bram36": 2.0,
+   "dsp": 1,
+   "wns_ns": 2.841,
+   "power_vectorless": {
+    "core_mw": 8.0,
+    "total_mw": 114.0,
+    "static_mw": 97.0
+   }
+  },
+  "implemented": {
+   "lut": 150,
+   "ff": 104,
+   "bram36": 2.0,
+   "dsp": 1,
+   "wns_ns": 2.666,
+   "power_vectorless": {
+    "core_mw": 7.034,
+    "total_mw": 111.124,
+    "static_mw": 97.199
+   },
+   "power_activity_real": {
+    "core_mw": 5.985,
+    "total_mw": 108.664,
+    "static_mw": 97.191,
+    "nj_per_sample": 63.8
+   },
+   "power_activity_synth": {
+    "core_mw": 6.058,
+    "total_mw": 108.74,
+    "static_mw": 97.191,
+    "nj_per_sample": 64.6
+   }
+  },
+  "busy_cycles_per_sample": 1066
+ },
+ "hamming": {
+  "synthesis": {
+   "lut": 155,
+   "ff": 104,
+   "bram36": 2.0,
+   "dsp": 1,
+   "wns_ns": 2.841,
+   "power_vectorless": {
+    "core_mw": 8.0,
+    "total_mw": 114.0,
+    "static_mw": 97.0
+   }
+  },
+  "implemented": {
+   "lut": 150,
+   "ff": 104,
+   "bram36": 2.0,
+   "dsp": 1,
+   "wns_ns": 2.666,
+   "power_vectorless": {
+    "core_mw": 7.034,
+    "total_mw": 111.124,
+    "static_mw": 97.199
+   },
+   "power_activity_real": {
+    "core_mw": 5.978,
+    "total_mw": 108.657,
+    "static_mw": 97.191,
+    "nj_per_sample": 63.7
+   },
+   "power_activity_synth": {
+    "core_mw": 6.051,
+    "total_mw": 108.733,
+    "static_mw": 97.191,
+    "nj_per_sample": 64.5
+   }
+  },
+  "busy_cycles_per_sample": 1066
+ },
+ "firls": {
+  "synthesis": {
+   "lut": 155,
+   "ff": 104,
+   "bram36": 2.0,
+   "dsp": 1,
+   "wns_ns": 2.841,
+   "power_vectorless": {
+    "core_mw": 8.0,
+    "total_mw": 114.0,
+    "static_mw": 97.0
+   }
+  },
+  "implemented": {
+   "lut": 150,
+   "ff": 104,
+   "bram36": 2.0,
+   "dsp": 1,
+   "wns_ns": 2.666,
+   "power_vectorless": {
+    "core_mw": 7.034,
+    "total_mw": 111.124,
+    "static_mw": 97.199
+   },
+   "power_activity_real": {
+    "core_mw": 5.764,
+    "total_mw": 108.437,
+    "static_mw": 97.19,
+    "nj_per_sample": 61.4
+   },
+   "power_activity_synth": {
+    "core_mw": 5.829,
+    "total_mw": 108.501,
+    "static_mw": 97.19,
+    "nj_per_sample": 62.1
+   }
+  },
+  "busy_cycles_per_sample": 1066
+ },
+ "lutmul": {
+  "synthesis": {
+   "lut": 474,
+   "ff": 199,
+   "bram36": 2.0,
+   "dsp": 0,
+   "wns_ns": 1.383,
+   "power_vectorless": {
+    "core_mw": 14.0,
+    "total_mw": 121.0,
+    "static_mw": 97.0
+   }
+  },
+  "implemented": {
+   "lut": 462,
+   "ff": 199,
+   "bram36": 2.0,
+   "dsp": 0,
+   "wns_ns": 0.455,
+   "power_vectorless": {
+    "core_mw": 12.628,
+    "total_mw": 116.912,
+    "static_mw": 97.217
+   },
+   "power_activity_real": {
+    "core_mw": 13.887,
+    "total_mw": 116.463,
+    "static_mw": 97.215,
+    "nj_per_sample": 148.2
+   },
+   "power_activity_synth": {
+    "core_mw": 14.932,
+    "total_mw": 117.514,
+    "static_mw": 97.219,
+    "nj_per_sample": 159.3
+   }
+  },
+  "busy_cycles_per_sample": 1067
+ },
+ "bitserial": {
+  "synthesis": {
+   "lut": 195,
+   "ff": 153,
+   "bram36": 2.0,
+   "dsp": 0,
+   "wns_ns": 3.651,
+   "power_vectorless": {
+    "core_mw": 9.0,
+    "total_mw": 116.0,
+    "static_mw": 97.0
+   }
+  },
+  "implemented": {
+   "lut": 189,
+   "ff": 153,
+   "bram36": 2.0,
+   "dsp": 0,
+   "wns_ns": 3.297,
+   "power_vectorless": {
+    "core_mw": 8.271,
+    "total_mw": 112.21,
+    "static_mw": 97.202
+   },
+   "power_activity_real": {
+    "core_mw": 5.401,
+    "total_mw": 107.786,
+    "static_mw": 97.188,
+    "nj_per_sample": 913.6
+   },
+   "power_activity_synth": {
+    "core_mw": 5.422,
+    "total_mw": 107.809,
+    "static_mw": 97.188,
+    "nj_per_sample": 917.2
+   }
+  },
+  "busy_cycles_per_sample": 16916
+ }
+}

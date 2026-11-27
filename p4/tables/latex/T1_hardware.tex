@@ -1,0 +1,23 @@
+\begin{table*}[t]
+\centering
+\caption{Every band-pass form built on the same FPGA (Artix-7 XC7A100T, 100~MHz, Vivado 2026.1), filter core only. Energy = core power (Vivado estimate from gate-level switching activity, static power excluded) $\times$ busy cycles $\times$ 10~ns; switching activity from MIT-BIH (M) or BUT~QDB (B) input. Delay in seconds at 360~Hz.}
+\label{tab:hw}
+\footnotesize
+\setlength{\tabcolsep}{4.5pt}
+\begin{tabular}{lrrrrrrrcc}
+\toprule
+Form & LUT & FF & BRAM & DSP & Cycles/sample & Core mW & nJ/sample & Delay (s) & Linear phase \\
+\midrule
+Kaiser FIR, 1057 taps & 150 & 104 & 2$\times$36k & 1 & 1066 & 5.99 & 63.8\,(M) & 1.47 & yes \\
+Hamming FIR, 1057 taps & 150 & 104 & 2$\times$36k & 1 & 1066 & 5.98 & 63.7\,(M) & 1.47 & yes \\
+Least-squares FIR, 1057 taps & 150 & 104 & 2$\times$36k & 1 & 1066 & 5.76 & 61.4\,(M) & 1.47 & yes \\
+LUT-multiplier FIR, 1057 taps & 462 & 199 & 2$\times$36k & 0 & 1067 & 13.89 & 148\,(M) & 1.47 & yes \\
+Bit-serial FIR, 1057 taps & 189 & 153 & 2$\times$36k & 0 & 16916 & 5.40 & 914\,(M) & 1.47 & yes \\
+Kaiser FIR + IIR notch 60/120 Hz & 360 & 180 & 2$\times$36k & 2 & 1084 & 6.60 & 71.5\,(M) & 1.47 & no \\
+\textbf{Multirate (proposed)} & 493 & 298 & 1$\times$18k & 1 & 50.36 & 6.61 & 3.33\,(B) & 1.63 & yes \\
+Multirate + IIR notch 60/120 Hz & 743 & 596 & 0.5$\times$36k & 2 & 71.36 & 7.19 & 5.13\,(B) & 1.63 & no \\
+IIR Butterworth (single rate) & 170 & 254 & 0 & 1 & 23 & 3.33 & 0.77\,(B) & varies$^a$ & no \\
+\bottomrule
+\end{tabular}
+\par\smallskip\footnotesize $^a$ Group delay 0.6 samples at 10~Hz, 163 samples at 0.5~Hz.
+\end{table*}

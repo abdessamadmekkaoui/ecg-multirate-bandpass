@@ -1,0 +1,5 @@
+# per-case results (in the Zenodo archive) and generated files
+codes/*/results/
+p4/iir_baseline/results_1440/
+__pycache__/
+*.pyc

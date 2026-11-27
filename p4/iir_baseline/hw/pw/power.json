@@ -1,0 +1,34 @@
+{
+ "util": {
+  "lut": 170,
+  "lutram": 0,
+  "ff": 254,
+  "ramb36": 0.0,
+  "ramb18": 0.0,
+  "dsp": 1
+ },
+ "wns_ns": 0.333,
+ "gate_real": {
+  "samples": 6000,
+  "outputs": 6000,
+  "mismatches": 0,
+  "busy_cycles_per_sample": 23.0
+ },
+ "gate_synth": {
+  "samples": 4000,
+  "outputs": 4000,
+  "mismatches": 0,
+  "busy_cycles_per_sample": 23.0
+ },
+ "power_real": {
+  "core_mw": 3.309,
+  "nj_per_sample": 0.761,
+  "uw_at_360hz": 0.274
+ },
+ "power_synth": {
+  "core_mw": 3.39,
+  "nj_per_sample": 0.78,
+  "uw_at_360hz": 0.281
+ },
+ "power_vectorless_mw": 5.105
+}

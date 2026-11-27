@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the letter (preferred-citation, once published) and this archive."
+title: "ecg-multirate-bandpass: code and results of a multirate linear-phase ECG band-pass on FPGA compared with a 1057-tap FIR and a single-rate IIR filter"
+type: software
+version: 1.0.0
+date-released: 2026-11-27
+license: MIT
+# doi: (add after the Zenodo upload)
+repository-code: "https://github.com/abdessamadmekkaoui/ecg-multirate-bandpass"
+authors:
+  - family-names: Mekkaoui
+    given-names: Abdessamad
+    affiliation: "BRET Lab, Mohammed VI University of Sciences and Health (UM6SS), Casablanca, Morocco"
+  - family-names: Hbibi
+    given-names: Abdelftah
+    # affiliation: (to add)
+  - family-names: El Yousfi Alaoui
+    given-names: My Hachem
+    affiliation: "BRET Lab, Mohammed VI University of Sciences and Health (UM6SS), Casablanca; ENSAM, Mohammed V University in Rabat, Morocco"
+keywords:
+  - ECG
+  - band-pass filter
+  - multirate
+  - linear phase
+  - FPGA
+  - energy per sample
+references:
+  - type: software
+    title: "ecg-fair-benchmark"
+    doi: 10.5281/zenodo.24592869
+    authors:
+      - family-names: Mekkaoui
+        given-names: Abdessamad
+      - family-names: El Yousfi Alaoui
+        given-names: My Hachem
+# After the journal version exists, add it here:
+# preferred-citation:
+#   type: article
+#   title: "A Multirate Linear-Phase ECG Band-Pass on FPGA: the Quality of a 1057-Tap FIR at 3.3 nJ per Sample"
+#   journal: "IEEE Embedded Systems Letters"

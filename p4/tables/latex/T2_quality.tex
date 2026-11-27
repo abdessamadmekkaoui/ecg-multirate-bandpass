@@ -1,0 +1,16 @@
+\begin{table}[t]
+\centering
+\caption{Quality on 1440 MIT-BIH cases (SNR gain in dB against the true clean signal; real = mean of electrode motion, muscle and baseline-wander noise) and distortion of the clean signal: fidelity (dB) and ST-level error (median over 48 records of the per-record median, $\mu$V; share of 80\,989 beats with an error above 100~$\mu$V).}
+\label{tab:quality}
+\small
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{lrrrrr}
+\toprule
+Filter & Real & Synth. & Fidelity & ST err. & $>$100\,$\mu$V \\
+\midrule
+Kaiser FIR & +8.27 & +2.51 & 24.9 & 2.2 & 0.0\,\% \\
+\textbf{Multirate} & +8.31 & +2.58 & 24.8 & 2.5 & 0.0\,\% \\
+IIR Butterworth & +5.15 & $-$2.14 & 12.0 & 98.9 & 47.1\,\% \\
+\bottomrule
+\end{tabular}
+\end{table}

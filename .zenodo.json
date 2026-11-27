@@ -1,0 +1,38 @@
+{
+  "title": "ecg-multirate-bandpass: code and results of a multirate linear-phase ECG band-pass on FPGA compared with a 1057-tap FIR and a single-rate IIR filter",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "description": "Code and results for the letter 'A Multirate Linear-Phase ECG Band-Pass on FPGA: the Quality of a 1057-Tap FIR at 3.3 nJ per Sample'. A 0.5-150 Hz multirate band-pass core on one DSP slice of an Artix-7 FPGA is compared with a 1057-tap Kaiser FIR filter and a single-rate Butterworth IIR filter built with the same flow. The archive holds the bit-exact integer model of the IIR baseline, the scripts that score it on 1440 MIT-BIH cases against a true clean signal, the ST-level error measure (48 clean records, 80 989 beats), the per-case results of the IIR, multirate and Kaiser FIR cores, the FPGA results (utilisation, timing, SAIF-based power) as JSON and Markdown files, and the scripts, tables and figures of the letter. It builds on the ecg-fair-benchmark archive (doi:10.5281/zenodo.24592869), which holds the integer model of the multirate core and the scorer. VHDL sources and data are not included (PhysioNet).",
+  "creators": [
+    {
+      "name": "Mekkaoui, Abdessamad",
+      "affiliation": "BRET Lab, Mohammed VI University of Sciences and Health (UM6SS), Casablanca, Morocco"
+    },
+    {
+      "name": "Hbibi, Abdelftah"
+    },
+    {
+      "name": "El Yousfi Alaoui, My Hachem",
+      "affiliation": "BRET Lab, Mohammed VI University of Sciences and Health (UM6SS), Casablanca; ENSAM, Mohammed V University in Rabat, Morocco"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "ECG",
+    "band-pass filter",
+    "multirate",
+    "linear phase",
+    "ST segment",
+    "FPGA",
+    "energy per sample",
+    "PhysioNet"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24592869",
+      "relation": "requires",
+      "scheme": "doi"
+    }
+  ],
+  "access_right": "open"
+}
